@@ -1,0 +1,2 @@
+ALTER TABLE subscriptions ADD COLUMN IF NOT EXISTS plan VARCHAR(50);
+ALTER TABLE subscriptions ADD COLUMN IF NOT EXISTS transaction_ref VARCHAR(255);
